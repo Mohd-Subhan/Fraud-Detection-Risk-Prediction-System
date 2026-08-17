@@ -1,0 +1,10 @@
+{
+    "threshold": 0.9768714308738708,
+    "threshold_metric": "F1-Score",
+    "model": "XGBoost + SMOTE",
+    "precision": 0.9594594594594594,
+    "recall": 0.7473684210526316,
+    "f1_score": 0.8402366863905325,
+    "roc_auc": 0.9642054908679087,
+    "pr_auc": 0.808185316358031
+}

@@ -1,0 +1,5 @@
+Model,Precision,Recall,F1-Score,ROC-AUC
+Logistic Regression - Baseline,0.8462,0.5789,0.6875,0.9594
+XGBoost + SMOTE,0.4084,0.8211,0.5455,0.9681
+Logistic Regression + SMOTE,0.0544,0.8737,0.1025,0.9603
+Logistic Regression + SMOTE,0.0544,0.8737,0.1025,0.9603

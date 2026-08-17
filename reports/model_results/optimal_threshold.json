@@ -1,0 +1,9 @@
+{
+    "model": "Tuned XGBoost + SMOTE",
+    "optimal_threshold": 0.9768714308738708,
+    "optimization_metric": "F1-Score",
+    "precision": 0.9594594594594594,
+    "recall": 0.7473684210526316,
+    "f1_score": 0.8402366863905325,
+    "roc_auc": 0.9642054908679087
+}

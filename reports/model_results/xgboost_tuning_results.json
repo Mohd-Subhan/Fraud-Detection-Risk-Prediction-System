@@ -1,0 +1,16 @@
+{
+    "model": "Tuned XGBoost + SMOTE",
+    "best_parameters": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 300,
+        "model__min_child_weight": 5,
+        "model__max_depth": 8,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 1.0
+    },
+    "best_cv_f1": 0.8179424367972792,
+    "test_precision": 0.7755102040816326,
+    "test_recall": 0.8,
+    "test_f1": 0.7875647668393783,
+    "test_roc_auc": 0.9642054908679087
+}
